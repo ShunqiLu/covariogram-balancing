@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this preprint or its reproducibility materials, please cite the article below."
+title: "Reproducibility materials for Exact Coordinate-Balancing Calculus and Sharp Stability for Symmetric Lattice Cross-Covariograms"
+type: software
+version: "0.1.0"
+repository-code: "https://github.com/ShunqiLu/covariogram-balancing"
+license-url: "https://github.com/ShunqiLu/covariogram-balancing/blob/main/LICENSE"
+authors:
+  - family-names: Lu
+    given-names: Shunqi
+    orcid: "https://orcid.org/0009-0005-8251-2070"
+    email: "32023210246@cueb.edu.cn"
+    affiliation: "School of Artificial Intelligence, Capital University of Economics and Business"
+preferred-citation:
+  type: article
+  title: "Exact Coordinate-Balancing Calculus and Sharp Stability for Symmetric Lattice Cross-Covariograms"
+  doi: "10.5281/zenodo.22178367"
+  version: "v1"
+  date-released: "2026-08-31"
+  authors:
+    - family-names: Lu
+      given-names: Shunqi
+      orcid: "https://orcid.org/0009-0005-8251-2070"
+  year: 2026
