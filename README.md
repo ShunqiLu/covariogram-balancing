@@ -5,6 +5,8 @@ coordinate balancing for symmetric lattice cross-covariograms, equality certific
 
 ## Paper
 
+[Paper page and abstract](https://shunqilu.github.io/publications/covariogram-balancing.html) · [Direct PDF](https://shunqilu.github.io/publications/covariogram-balancing.pdf).
+
 - [Preprint PDF](paper/covariogram-balancing.pdf).
 - [Supplementary appendix PDF](paper/online_resource_crypto.pdf).
 
